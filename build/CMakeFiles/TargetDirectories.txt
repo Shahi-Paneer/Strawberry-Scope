@@ -1,2 +1,0 @@
-/home/jaiden/Documents/Strawberry-Scope/build/CMakeFiles/edit_cache.dir
-/home/jaiden/Documents/Strawberry-Scope/build/CMakeFiles/rebuild_cache.dir
